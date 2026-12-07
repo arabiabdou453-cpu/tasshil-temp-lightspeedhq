@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunklightspeed_marketing=globalThis.webpackChunklightspeed_marketing||[]).push([[5638],{43112(t,e,n){function l(t){t.forEach((e,n)=>{var l;0!==n?"right"!==(null===(l=t[n-1])||void 0===l?void 0:l.dataset.moduleContentAlignment)?e.dataset.moduleContentAlignment="right":e.dataset.moduleContentAlignment="left":e.dataset.moduleContentAlignment="right"})}n.r(e),n.d(e,{default:()=>l})}}]);
+//# sourceMappingURL=acfModules-halfWidthAlternator.chunk.e53ec58e5a7676d734c3.js.map

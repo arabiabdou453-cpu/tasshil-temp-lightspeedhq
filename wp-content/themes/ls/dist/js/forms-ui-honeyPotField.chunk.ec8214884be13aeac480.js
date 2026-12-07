@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunklightspeed_marketing=globalThis.webpackChunklightspeed_marketing||[]).push([[6018],{4706(e,a,o){o.r(a),o.d(a,{default:()=>l});var t=o(67024);const l=(e,a)=>{const o=e.querySelector('[name="fax"]');o&&o.value&&(0,t.Y)().logUserAction("Honeypot field has been filled out",{searchTerm:"honeypot-has-value",tags:["forms","honeypot"],fileName:"honeyPotFeld.ts",additionalData:{honeyPotFieldValue:o.value,error:a}})}}}]);
+//# sourceMappingURL=forms-ui-honeyPotField.chunk.ec8214884be13aeac480.js.map

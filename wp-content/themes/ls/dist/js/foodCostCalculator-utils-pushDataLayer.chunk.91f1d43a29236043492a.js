@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunklightspeed_marketing=globalThis.webpackChunklightspeed_marketing||[]).push([[8056],{43508(a,e,i){function r(a){const e=Array.isArray(window.dataLayer)?window.dataLayer:[];e.push(a),window.dataLayer=e}i.r(e),i.d(e,{pushDataLayer:()=>r})}}]);
+//# sourceMappingURL=foodCostCalculator-utils-pushDataLayer.chunk.91f1d43a29236043492a.js.map

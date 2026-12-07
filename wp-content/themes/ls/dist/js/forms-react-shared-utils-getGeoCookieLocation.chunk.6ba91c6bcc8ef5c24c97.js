@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunklightspeed_marketing=globalThis.webpackChunklightspeed_marketing||[]).push([[3937],{62871(e,g,i){i.r(g),i.d(g,{default:()=>a});var t=i(39452);const a=()=>(new t.N).getCookie("geoConfig")}}]);
+//# sourceMappingURL=forms-react-shared-utils-getGeoCookieLocation.chunk.6ba91c6bcc8ef5c24c97.js.map

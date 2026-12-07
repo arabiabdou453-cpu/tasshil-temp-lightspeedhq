@@ -1,0 +1,11 @@
+{
+    "name": "Lightspeed",
+    "short_name": "Lightspeed",
+    "icons": [{
+        "src": "google-touch-icon.png",
+        "sizes": "512x512"
+    }],
+    "background_color": "#ffffff",
+    "theme_color": "#e81c1c",
+    "display": "fullscreen"
+}

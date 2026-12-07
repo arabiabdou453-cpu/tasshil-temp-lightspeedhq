@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunklightspeed_marketing=globalThis.webpackChunklightspeed_marketing||[]).push([[8782],{99324(e,i,n){function t(e){e.forEach(e=>e.addEventListener("change",function(){window.location=this.value}))}n.r(i),n.d(i,{default:()=>t})}}]);
+//# sourceMappingURL=dropdownFilter-dropdownFilter.chunk.a40ee1bc133e3bea3d90.js.map

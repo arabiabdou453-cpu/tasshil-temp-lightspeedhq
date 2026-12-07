@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunklightspeed_marketing=globalThis.webpackChunklightspeed_marketing||[]).push([[4477],{96363(e,t,n){n.r(t),n.d(t,{default:()=>l});var r=n(99243),i=n(94229),s=n(81785);const l=(e,t)=>{if(!t)return;const n=t.closest("form");if(!n)return;const l=new r.GU(n);s.d.sendEvent(l.getFormGTMObject(e?"field_completed":"field_validation_error",(0,i.Y)(t),t.name))}}}]);
+//# sourceMappingURL=forms-react-shared-utils-sendGTMEvent.chunk.85743e8600a6af7731c6.js.map

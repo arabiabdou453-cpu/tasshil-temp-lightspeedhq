@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunklightspeed_marketing=globalThis.webpackChunklightspeed_marketing||[]).push([[4e3],{23306(e,a,l){function r(e){Array.prototype.slice.call(e).forEach(e=>{Array.prototype.slice.call(e.children).filter(e=>"SOURCE"===e.tagName).forEach(e=>e.src=e.dataset.videoSrc),e.load()})}l.r(a),l.d(a,{default:()=>r})}}]);
+//# sourceMappingURL=delayVideoLoad-delayVideoLoad.chunk.2a82b54805efe8708cef.js.map

@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunklightspeed_marketing=globalThis.webpackChunklightspeed_marketing||[]).push([[2056],{44110(e,l,t){t.r(l),t.d(l,{default:()=>a});var n=t(96540);const a=({title:e,emailConfirmation:l,message:t})=>n.createElement("div",null,e&&n.createElement("h1",null,e),l&&n.createElement("p",null,l),t&&n.createElement("div",{dangerouslySetInnerHTML:{__html:t}}))}}]);
+//# sourceMappingURL=clickwrapContractPage-Header.chunk.3460705bb7977ae925ff.js.map

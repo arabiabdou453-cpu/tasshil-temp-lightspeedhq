@@ -1,0 +1,9 @@
+{
+  "name": "lightspeedhq-clone",
+  "version": "1.0.0",
+  "description": "Local clone of https://www.lightspeedhq.com/",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

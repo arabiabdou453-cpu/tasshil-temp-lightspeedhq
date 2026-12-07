@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunklightspeed_marketing=globalThis.webpackChunklightspeed_marketing||[]).push([[4260],{55392(e,t,a){a.r(t),a.d(t,{default:()=>l});var i=a(51236),n=a(97418);function l(e){e.forEach(e=>{const t=e.querySelector('[data-comparison-table="pagination"]');new i.A(e,{direction:"horizontal",loop:!0,slidesPerView:1,spaceBetween:20,centeredSlides:!0,pagination:{el:t,type:"bullets"}})})}i.A.use([n.dK,n.Jq])}}]);
+//# sourceMappingURL=acfModules-comparisonTable.chunk.008cd87963a9ca7b9621.js.map

@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunklightspeed_marketing=globalThis.webpackChunklightspeed_marketing||[]).push([[6806],{53244(e,a,i){i.r(a),i.d(a,{default:()=>n});var t=i(39452);function n(e){return(()=>{const a=new t.N,i="subscribedToBlog";a.getCookie(i)||e.forEach(e=>{e.addEventListener("submit",function(){window.registerCookieComplianceCallback({callback:()=>a.setCookie(i,1,365),category:"functional",isCallOptanonWrapper:!0})})})})()}}}]);
+//# sourceMappingURL=setBlogSubscriptionCookie-setBlogSubscriptionCookie.chunk.bbefbe499fc014507f69.js.map

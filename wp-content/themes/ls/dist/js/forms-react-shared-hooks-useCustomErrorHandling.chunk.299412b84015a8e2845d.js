@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunklightspeed_marketing=globalThis.webpackChunklightspeed_marketing||[]).push([[4021],{1187(t,e,r){r.r(e),r.d(e,{default:()=>u});var s=r(96540);function u({inputElement:t,errorMsgObj:e}){const[r,u]=(0,s.useState)("");return{clearCustomError:()=>{t&&(t.setCustomValidity(""),u(""))},setCustomError:(r="default")=>{if(t){const s=e[r];return t.setCustomValidity(s),u(s),s}},errorMessage:r}}}}]);
+//# sourceMappingURL=forms-react-shared-hooks-useCustomErrorHandling.chunk.299412b84015a8e2845d.js.map

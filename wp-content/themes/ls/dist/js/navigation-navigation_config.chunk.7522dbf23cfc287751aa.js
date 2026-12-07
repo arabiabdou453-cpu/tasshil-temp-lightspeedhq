@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunklightspeed_marketing=globalThis.webpackChunklightspeed_marketing||[]).push([[1149],{9043(e){e.exports=JSON.parse('{"navigation_link_attribute":"data-menu-link"}')}}]);

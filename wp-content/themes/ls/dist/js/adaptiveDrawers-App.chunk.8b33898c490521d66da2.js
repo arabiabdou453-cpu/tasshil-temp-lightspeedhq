@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunklightspeed_marketing=globalThis.webpackChunklightspeed_marketing||[]).push([[5794,8203],{1231(e,a,t){t.r(a),t.d(a,{default:()=>l});var r=t(5338),c=t(96540),d=t(8422);function l(){document.querySelectorAll("[data-react=adaptiveDrawers]").forEach(e=>{(0,r.createRoot)(e).render(c.createElement(d.default,{reactAdaptiveDrawers:e.dataset.reactAdaptiveDrawers}))})}}}]);
+//# sourceMappingURL=adaptiveDrawers-App.chunk.8b33898c490521d66da2.js.map

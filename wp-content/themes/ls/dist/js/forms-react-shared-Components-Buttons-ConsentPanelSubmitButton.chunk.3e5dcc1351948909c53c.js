@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunklightspeed_marketing=globalThis.webpackChunklightspeed_marketing||[]).push([[2262],{77144(t,n,e){e.r(n),e.d(n,{default:()=>i});var a=e(96540);function i({text:t,onClick:n,className:e}){return a.createElement("button",{className:"gb-button-cta-form--inline gb-button-cta-form--inline--on-dark ".concat(e),onClick:t=>n(t),type:"submit","data-tracking-button-name":"cta-form--inline"},t)}}}]);
+//# sourceMappingURL=forms-react-shared-Components-Buttons-ConsentPanelSubmitButton.chunk.3e5dcc1351948909c53c.js.map

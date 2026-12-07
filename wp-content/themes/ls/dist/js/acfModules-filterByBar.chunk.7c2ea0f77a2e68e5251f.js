@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunklightspeed_marketing=globalThis.webpackChunklightspeed_marketing||[]).push([[2509],{70899(a,e,t){t.r(e),t.d(e,{default:()=>n});var i=t(49503);function n(a){a.forEach(a=>{a.addEventListener("change",()=>{let e=(0,i.ls)();e[a.dataset.param]=a.value,location.href=location.origin+location.pathname+"?"+(0,i.$6)(e)})})}}}]);
+//# sourceMappingURL=acfModules-filterByBar.chunk.7c2ea0f77a2e68e5251f.js.map

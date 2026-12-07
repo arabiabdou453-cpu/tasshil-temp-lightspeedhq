@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunklightspeed_marketing=globalThis.webpackChunklightspeed_marketing||[]).push([[2318],{75650(t,e,n){function a(t){if(!/^(?:[a-z][a-z\d+.-]*:)?\/\//i.test(t))return t.replace(/^\/+|\/+$/g,"");try{return new URL(t,window.location.origin).pathname.replace(/^\/+|\/+$/g,"")}catch(t){return""}}function i(){const t=document.body.dataset.raqSsboFlow;return!!t&&a(window.location.pathname)===a(t)}n.r(e),n.d(e,{default:()=>i})}}]);
+//# sourceMappingURL=forms-utils-isCurrentPageSSBORAQFlow.chunk.8a0cb653aaaa8cd61de2.js.map

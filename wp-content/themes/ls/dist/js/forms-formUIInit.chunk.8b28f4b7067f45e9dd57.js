@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunklightspeed_marketing=globalThis.webpackChunklightspeed_marketing||[]).push([[9883],{70229(e,a,t){t.r(a),t.d(a,{default:()=>s});var l=t(10495);const s=e=>{const a=e;a.length>0&&a.forEach(e=>{e&&new l.default(e).loadFormSpecs()})}}}]);
+//# sourceMappingURL=forms-formUIInit.chunk.8b28f4b7067f45e9dd57.js.map

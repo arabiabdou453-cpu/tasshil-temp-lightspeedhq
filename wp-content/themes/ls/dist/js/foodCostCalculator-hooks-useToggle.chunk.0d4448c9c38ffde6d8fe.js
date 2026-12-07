@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunklightspeed_marketing=globalThis.webpackChunklightspeed_marketing||[]).push([[7229],{56923(e,g,s){s.r(g),s.d(g,{useToggle:()=>l});var t=s(96540);const l=e=>{const[g,s]=(0,t.useState)(e);return{isToggled:g,setToggle:s,toggle:()=>s(e=>!e)}}}}]);
+//# sourceMappingURL=foodCostCalculator-hooks-useToggle.chunk.0d4448c9c38ffde6d8fe.js.map

@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunklightspeed_marketing=globalThis.webpackChunklightspeed_marketing||[]).push([[1673],{58991(e,t,n){n.r(t),n.d(t,{default:()=>r});var o=n(96540);function r({region:e,reactProductType:t}){return o.createElement("div",{style:{backgroundColor:"green",color:"white",fontSize:"14px",fontWeight:"bold",textAlign:"center"}},o.createElement("p",null,"Region: ",e.country_code,e.state_code?"_".concat(e.state_code):""," || Product Type:"," ",t))}}}]);
+//# sourceMappingURL=logoGroupModules-Components-Debug.chunk.13127715789b5b04a41d.js.map
